@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://codevenientlab.github.io/cbi-health-clinic/sitemap.xml
